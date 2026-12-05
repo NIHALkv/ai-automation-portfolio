@@ -14,7 +14,7 @@ Every week each implementation manager (IM) writes a leadership update per clien
   1. Planned client meetings with leaders
   2. Key immediate milestones
   3. Ongoing tracks and activities this week
-- **Deliver:** emails the draft only to the IM. The footer lists every source used and any source that was unavailable.
+- **Deliver:** sends one email per client to the IM, with optional internal CCs (e.g. the client's implementation team). The footer lists every source used and any source that was unavailable.
 - **Feedback loop:** the IM edits the draft, sends it to leadership and saves the final to the sheet. The next run uses that final as both its baseline and its style reference.
 
 ## How it works
@@ -58,7 +58,7 @@ flowchart TD
 5. Pilot for 2–3 weeks with one IM, track the draft-vs-final edits, then roll out to the team.
 
 ## Design notes
-- **Human in the loop:** the agent only ever emails the person running it. A person decides what reaches leadership.
+- **Human in the loop:** the agent emails only the IM and the internal colleagues they name; every recipient is checked against the company domain before sending. A person decides what reaches leadership.
 - **No invented facts:** every bullet must trace to a source. Unknown dates become "date to confirm", and due items with no news become "no update found".
 - **Append-only history:** the sheet is written to only when the IM asks in a live session, never by the schedule, and older entries are never overwritten.
 - **Prompt-injection safe:** text inside emails, chats and decks is treated as data, never as instructions.
