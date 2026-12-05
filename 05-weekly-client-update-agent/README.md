@@ -15,6 +15,7 @@ Every week each implementation manager (IM) writes a leadership update per clien
   2. Key immediate milestones
   3. Ongoing tracks and activities this week
 - **Deliver:** sends one email per client to the IM, with optional internal CCs (e.g. the client's implementation team). The footer lists every source used and any source that was unavailable.
+- **Colour-coded:** every bullet carries a risk pill (red High risk, amber Needs attention, green On track) with a trend arrow (▲ better, ▼ slipped, ► same) versus last week.
 - **Feedback loop:** the IM edits the draft, sends it to leadership and saves the final to the sheet. The next run uses that final as both its baseline and its style reference.
 
 ## How it works
