@@ -17,14 +17,9 @@ Every Friday each Implementation Manager wrote a leadership update per client by
 
 Works with connectors (Gmail, Google Sheets, Microsoft 365) **or with no plugins at all**: in Browser mode it uses your own signed-in Chrome through Claude in Chrome.
 
-## Set it up (one time, ~5 minutes)
+## Set it up (one time)
 
-1. **Get the sheet ID.** Ask your manager for the Account Planning sheet link. The ID is the long code between `/d/` and `/edit` in the URL.
-2. **Download** [`weekly-client-update.zip`](weekly-client-update.zip) and unzip it.
-3. **Add the sheet ID.** Open `weekly-client-update/SKILL.md` in any text editor, replace `<ACCOUNT_PLANNING_SHEET_ID>` with the ID, save.
-4. **Zip the folder again** (the `weekly-client-update` folder, with `SKILL.md` inside).
-5. **Upload to Claude:** claude.ai → Settings → Capabilities → Skills → Upload skill → pick the zip (menu names can shift slightly between app versions). (If you don't see Skills, ask your Claude admin to enable it for your account.)
-6. **Install Claude in Chrome** (the browser extension) and sign in to Gmail, Google Calendar and Teams in that Chrome with your work account. Allow the extension on those sites when it asks.
+Download [`weekly-client-update.zip`](weekly-client-update.zip) and upload it in Claude: Settings → Capabilities → Skills → Upload skill. That's it. The Account Planning sheet is common for the whole team and is already set in the skill.
 
 ## Use it
 
@@ -40,6 +35,8 @@ Client names must match column A of the Account Planning sheet. More examples:
 weekly update for Client A RMS and Client B RMS, CC teammate1@yourcompany.com for Client A
 weekly update for Client A RMS, no plugins, use the browser
 ```
+
+No Gmail or Teams plugin access? Add `use the browser`: it then works through the Claude in Chrome extension in your own signed-in Chrome.
 
 Claude reads the sources, drafts the update and emails it to you as
 `Weekly Leadership Update – <client> (<date>)`. Review it, edit, and forward to leadership yourself.

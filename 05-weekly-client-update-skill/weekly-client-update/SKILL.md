@@ -15,10 +15,10 @@ Anyone on the implementation team can run this. They name one or more clients; t
 
 ## Fixed settings (same for everyone on the team)
 
-Replace `<ACCOUNT_PLANNING_SHEET_ID>` with your team's Account Planning sheet ID (the long code in the sheet URL between `/d/` and `/edit`) before you add the skill. It is shared internally, never in this public repo. If it is still the placeholder, ask the runner for the sheet link once.
+The Account Planning sheet is the same for everyone; the ID below is already set.
 
 ```yaml
-baseline_sheet_id: <ACCOUNT_PLANNING_SHEET_ID>
+baseline_sheet_id: 154taU-0Uj_dc_IWHO8Y9qkgwhsmg5PdJIsg-CEUti7A
 baseline_tab: Account Planning
 lookback: since the date of the latest entry in the client's Weekly updates cell (max 10 days)
 ```
