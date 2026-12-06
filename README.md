@@ -14,6 +14,7 @@ Each project started from a real, repetitive operational problem and turned it i
 | 02 | [Bench Reconciliation](02-bench-reconciliation/) | Cross-checks 3 data sources (client staffing, platform allocations, offline bench list) to flag mismatches and people with no allocation. | Python, pandas |
 | 03 | [JD Template Checker](03-jd-template-checker/) | Scores job descriptions against a mandatory section template and builds a status matrix. Non-compliant JDs were causing job-request creation to fail. | Python, regex, pandas |
 | 04 | [Approval Workflow Agent](04-approval-workflow-agent/) | Checks pending approvals against an approver hierarchy and sends a daily status email. | Python, pandas, SMTP |
+| 05 | [Weekly Client Update skill](05-weekly-client-update-skill/) | Claude skill: drafts the weekly client leadership update from the planning sheet, Gmail, Teams and calendar, in the runner's own style, and emails it to them. Works with connectors or with no plugins via the browser. Shared with the implementation team. | Claude Skills, Claude in Chrome |
 
 ## Problem → solution
 
@@ -23,6 +24,7 @@ Each project started from a real, repetitive operational problem and turned it i
 | Manual VLOOKUPs across 3 spreadsheets to find bench gaps | One command, Excel output with every gap categorised |
 | JR creation failing with no clear reason | Every JD scored, missing sections named |
 | No visibility on wrong-approver approvals | Daily email with correct / wrong / pending counts |
+| 1–2 hours per client writing the Friday update by hand | Colour-coded draft in the inbox, reviewed in minutes |
 
 ## Quick start
 
